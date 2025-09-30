@@ -1,0 +1,275 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Algebra Review for Data Science",
+    "section": "",
+    "text": "How the Book is Organized\nWelcome to Algebra Primer for Data Science — a practical hands-on review of the algebra necessary for data science.\nEach section includes:",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Preface</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#how-the-book-is-organized",
+    "href": "index.html#how-the-book-is-organized",
+    "title": "Algebra Review for Data Science",
+    "section": "[under construction]",
+    "text": "Part I — Operations and Equations\n\nOrder of Operations (PEMDAS)\nProperties of Arithmetic\nLinear Equations\n\nPart II — Functions\n\nLinear Functions\nQuadratic Functions\nExponentials and Logarithmics\n[under construction]",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Preface</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/pemdas.html",
+    "href": "algebra/pemdas.html",
+    "title": "Order of Operations (PEMDAS)",
+    "section": "",
+    "text": "Examples\nMathematics follows a standard order of operations so that everyone evaluates expressions the same way. This order is often remembered with the acronym PEMDAS:\nMultiplication and division are performed left to right, as are addition and subtraction.",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Order of Operations (PEMDAS)</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/pemdas.html#examples",
+    "href": "algebra/pemdas.html#examples",
+    "title": "Order of Operations (PEMDAS)",
+    "section": "",
+    "text": "\\(100 / 10 * 5 = 10 * 5 = 50\\)  Multiplication and division are done left to right.\n\\(2 + 3 * 4 = 2 + 12 = 14\\)  Multiplication happens before addition.\n\\((2 + 3) * 4 = 5 * 4 = 20\\)  Parentheses change the order.\n\\(10 - 2^3 = 10 - 8 = 2\\)  Exponents before subtraction.",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Order of Operations (PEMDAS)</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/pemdas.html#exercises",
+    "href": "algebra/pemdas.html#exercises",
+    "title": "Order of Operations (PEMDAS)",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nExercise 1\n\n\n\nEvaluate: \\(3 + 6 * 2^2\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(3 + 6 * 4 = 3 + 24 = \\mathbf{27}\\)\n\n\n\n\n\n\n\n\n\n\n\nExercise 2\n\n\n\nEvaluate: \\((8 - 2) * 3 + 4^2\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(6 * 3 + 16 = 18 + 16 = \\mathbf{34}\\)\n\n\n\n\n\n\n\n\n\n\n\nExercise 3\n\n\n\nEvaluate: \\(50 / (2 * 5) + 7\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(50 / 10 + 7 = 5 + 7 = \\mathbf{12}\\)",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Order of Operations (PEMDAS)</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/properties.html",
+    "href": "algebra/properties.html",
+    "title": "Properties of Arithmetic",
+    "section": "",
+    "text": "Properties\nMathematics relies on a few fundamental properties of operations that allow us to simplify and rearrange expressions. These rules are used constantly, often without being stated.",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Properties of Arithmetic</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/properties.html#properties",
+    "href": "algebra/properties.html#properties",
+    "title": "Properties of Arithmetic",
+    "section": "",
+    "text": "Commutative Property\n\nAddition: \\(a + b = b + a\\)\nMultiplication: \\(a * b = b * a\\)\n\n Order doesn’t matter for addition or multiplication.\nAssociative Property\n\nAddition: \\((a + b) + c = a + (b + c)\\)\nMultiplication: \\((a * b) * c = a * (b * c)\\)\n\n Grouping doesn’t matter for addition or multiplication.\nDistributive Property\n\n\\(a(b + c) = ab + ac\\)\n\n Multiplication distributes over addition.\n\n\n\nExamples\n\n\\(4 + 7 = 7 + 4\\)\n An example of the commutative property.\n\\((2 + 3) + 5 = 2 + (3 + 5)\\)\n An example of the associative property.\n\\(3(4 + 5) = 3 * 4 + 3 * 5 = 12 + 15 = 27\\)\n An example of the distributive property.\n\\(2(x + 3) - (x - 4) = 2x + 6 - x + 4 = x + 10\\)\n More distributive property.",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Properties of Arithmetic</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/properties.html#foil-method-for-binomials",
+    "href": "algebra/properties.html#foil-method-for-binomials",
+    "title": "Properties of Arithmetic",
+    "section": "FOIL Method for Binomials",
+    "text": "FOIL Method for Binomials\nWhen multiplying two binomials, the distributive property is applied twice. The FOIL method is a handy shortcut:\n\nFirst terms\nOuter terms\nInner terms\nLast terms\n\n\nExamples\n\n\\((x + 3)(x + 5)\\)\n\\(= x (x) + x (5) + 3 (x) + 3 (5)\\)\n\\(= x^2 + 5x + 3x + 15\\)\n\\(= x^2 + 8x + 15\\)\n\\((2x - 4)(x + 7)\\)\n\\(= 2x (x) + 2x (7) + (-4) (x) + (-4) (7)\\)\n\\(= 2x^2 + 14x - 4x - 28\\)\n\\(= 2x^2 + 10x - 28\\)",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Properties of Arithmetic</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/properties.html#exercises",
+    "href": "algebra/properties.html#exercises",
+    "title": "Properties of Arithmetic",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nExercise 1\n\n\n\nSimplify: \\(2(3 + 7)\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(2(3 + 7) = 2 (3) + 2 (7) = 6 + 14 = \\mathbf{20}\\)\n\n\n\n\n\n\n\n\n\n\n\nExercise 2\n\n\n\nWhich property is illustrated? \\(9 + (4 + 1) = (9 + 4) + 1\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\nThis is the associative property of addition.\n\n\n\n\n\n\n\n\n\n\n\nExercise 3\n\n\n\nSimplify using the distributive property: \\(5(x + 2)\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(5(x + 2) = \\mathbf{5x + 10}\\)\n\n\n\n\n\n\n\n\n\n\n\nExercise 4\n\n\n\nSimplify: \\(3(x - 4) + 2(x + 5)\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(3x - 12 + 2x + 10 = \\mathbf{5x - 2}\\)\n\n\n\n\n\n\n\n\n\n\n\nExercise 5\n\n\n\nExpand: \\((x + 2)(x + 6)\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\((x + 2)(x + 6) = x^2 + 6x + 2x + 12 = \\mathbf{x^2 + 8x + 12}\\)\n\n\n\n\n\n\n\n\n\n\n\nExercise 6\n\n\n\nExpand: \\((3x - 1)(x + 4)\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\((3x - 1)(x + 4) = 3x^2 + 12x - x - 4 = \\mathbf{3x^2 + 11x - 4}\\)\n\n\n\n\n\n\n\n\n\n\n\nExercise 7\n\n\n\nExpand: \\((2x + 3)(2x - 3)\\)\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\((2x + 3)(2x - 3) = 4x^2 - 6x + 6x - 9 = \\mathbf{4x^2 - 9}\\)",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Properties of Arithmetic</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/linear_equations.html",
+    "href": "algebra/linear_equations.html",
+    "title": "Linear Equations",
+    "section": "",
+    "text": "Examples\nA linear equation in one variable is an equation where the variable appears only to the first power (no squares, roots, or denominators with variables). The general form is:\n\\[\nax + b = c,\n\\]\nwhere \\(a\\), \\(b\\), and \\(c\\) are constants and \\(a \\neq 0\\).\nThe goal is to solve for \\(x\\).\n\\[\n\\begin{align*}\nx + 5 &= 12 \\\\\nx &= \\mathbf{7} & &\\textit{subtract $5$ from both sides}\n\\end{align*}\n\\]\n\\[\n\\begin{align*}\n3x &= 18 \\\\\nx &= \\mathbf{6} & &\\textit{divide both sides by $3$}\n\\end{align*}\n\\]\n\\[\n\\begin{align*}\n2x + 3 &= 11 \\\\\n2x &= 8  & &\\textit{subtract $3$ from both sides} \\\\\nx &= \\mathbf{4}   & &\\textit{divide both sides by $2$}\n\\end{align*}\n\\]\n\\[\n\\begin{align*}\n5x - 7 &= 2x + 8 \\\\\n3x - 7 &= 8   & &\\textit{subtract $2x$ from both sides} \\\\\n3x &= 15      & &\\textit{add $7$ to both sides} \\\\\nx &= \\mathbf{5}        & &\\textit{divide both sides by $3$}\n\\end{align*}\n\\]",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Linear Equations</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/linear_equations.html#examples",
+    "href": "algebra/linear_equations.html#examples",
+    "title": "Linear Equations",
+    "section": "",
+    "text": "Solve \\(x + 5 = 12\\).\n\n\n\nSolve \\(3x = 18\\).\n\n\n\nSolve \\(2x + 3 = 11\\).\n\n\n\nSolve \\(5x - 7 = 2x + 8\\).",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Linear Equations</span>"
+    ]
+  },
+  {
+    "objectID": "algebra/linear_equations.html#exercises",
+    "href": "algebra/linear_equations.html#exercises",
+    "title": "Linear Equations",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nExercise 1: Solve: \\(x + 9 = 14\\)\n\n\n\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\[\n\\begin{align*}\nx + 9 &= 14 \\\\\nx &= \\mathbf{5} & &\\textit{subtract $9$ from both sides}\n\\end{align*}\n\\]\n\n\n\n\n\n\n\n\n\n\n\nExercise 2: Solve: \\(4x = 28\\)\n\n\n\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\[\n\\begin{align*}\n4x &= 28 \\\\\nx &= \\mathbf{7} & &\\textit{divide both sides by $4$}\n\\end{align*}\n\\]\n\n\n\n\n\n\n\n\n\n\n\nExercise 3: Solve: \\(3x + 5 = 20\\)\n\n\n\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\[\n\\begin{align*}\n3x + 5 &= 20 \\\\\n3x &= 15 & &\\textit{subtract $5$ from both sides} \\\\\nx &= \\mathbf{5}   & &\\textit{divide both sides by $3$}\n\\end{align*}\n\\]\n\n\n\n\n\n\n\n\n\n\n\nExercise 4: Solve: \\(7x - 4 = 3x + 12\\)\n\n\n\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\[\n\\begin{align*}\n7x - 4 &= 3x + 12 \\\\\n4x - 4 &= 12  & &\\textit{subtract $3x$ from both sides} \\\\\n4x &= 16      & &\\textit{add $4$ to both sides} \\\\\nx &= \\mathbf{4}        & &\\textit{divide both sides by $4$}\n\\end{align*}\n\\]\n\n\n\n\n\n\n\n\n\n\n\nExercise 5: Solve: \\(5(x - 2) = 3x + 4\\)\n\n\n\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\[\n\\begin{align*}\n5(x - 2) &= 3x + 4 \\\\\n5x - 10 &= 3x + 4 & &\\textit{distribute} \\\\\n2x - 10 &= 4      & &\\textit{subtract $3x$ from both sides} \\\\\n2x &= 14          & &\\textit{add $10$ to both sides} \\\\\nx &= \\mathbf{7}            & &\\textit{divide both sides by $2$}\n\\end{align*}\n\\]",
+    "crumbs": [
+      "Part I — Operations and Equations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Linear Equations</span>"
+    ]
+  },
+  {
+    "objectID": "functions/linear_functions.html",
+    "href": "functions/linear_functions.html",
+    "title": "Linear Functions",
+    "section": "",
+    "text": "Overview\nA linear function describes a straight-line relationship between two variables. Linear functions form the foundation of linear regression models in data science.",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Linear Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/linear_functions.html#definitions",
+    "href": "functions/linear_functions.html#definitions",
+    "title": "Linear Functions",
+    "section": "Definitions",
+    "text": "Definitions\n\nLinear function (in one variable): \\[\nf(x) = mx + b\n\\] where \\(m\\) and \\(b\\) are constants.\nGraph:\nThe graph of a linear function is a straight line in the plane.\nSlope \\(m\\):\nThe slope is the rate of change of the function. It equals the slope of the line that is the graph of the function.\nIntercept \\(b\\):\nThe intercept is the point where the graph crosses the vertical axis.\n\n\n\n\n\n\n\nSide Note: Affine vs. Linear\n\n\n\nIn mathematics, functions of the form \\(f(x) = mx+b\\) are called affine functions. A “true” linear function has the form \\(f(x) = mx\\) (no intercept). In data science, however, the term linear function (or linear model) usually includes the intercept.",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Linear Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/linear_functions.html#examples",
+    "href": "functions/linear_functions.html#examples",
+    "title": "Linear Functions",
+    "section": "Examples",
+    "text": "Examples\n\nBasic form\n\\(f(x) = 2x + 3\\)\n\nGraph is a line with slope \\(m = 2\\).\n\nThe line crosses the vertical axis at \\(b = 3\\).\n\nFor instance, \\(f(5) = 13\\).\n\nGiven a point and slope\nFind the linear function with slope \\(m = -1\\) that passes through the point \\((2,1)\\).\n\nGeneral form: \\(f(x) = -x + b\\).\n\nSubstitute \\((2,1)\\): \\(1 = -2 + b \\;\\Rightarrow\\; b = 3\\).\n\nEquation: \\(f(x) = -x + 3\\).\n\nGiven two points\nFind the linear function whose graph passes through \\((0,80)\\) and \\((6,68)\\).\n\nSlope: \\(m = (68-80)/(6-0) = -12/6 = -2\\).\n\nGeneral form: \\(f(x) = -2x + b\\).\n\nSubstitute \\((0,80)\\): \\(80 = -2(0) + b \\;\\Rightarrow\\; b = 80\\).\n\nEquation: \\(f(x) = -2x + 80\\).\n\nApplied context\nThe cost to rent a car is modeled by\n\\[\nC(d) = 40d + 100,\n\\] where \\(d\\) is the number of days.\n\nSlope = 40: each additional day adds $40.\n\nIntercept = 100: base fee of $100.\n\nFor 5 days: \\(C(5) = 300\\).",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Linear Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/linear_functions.html#exercises",
+    "href": "functions/linear_functions.html#exercises",
+    "title": "Linear Functions",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nExercise 1\n\n\n\nFind the linear function whose graph passes through the points \\((1,2)\\) and \\((2,1)\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\nSlope: \\(m = (1-2)/(2-1) = -1\\).\n\nGeneral form: \\(f(x) = -x + b\\).\n\nUse \\((1,2)\\): \\(2 = -1(1) + b \\;\\Rightarrow\\; b = 3\\).\n\nEquation: \\(f(x) = -x + 3\\).\n\n\n\n\n\n\n\n\n\n\n\n\nExercise 2\n\n\n\nFind the linear function whose graph has slope \\(2\\) and passes through \\((1,0)\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\nGeneral form: \\(f(x) = 2x + b\\).\n\nUse \\((1,0)\\): \\(0 = 2(1) + b \\;\\Rightarrow\\; b = -2\\).\n\nEquation: \\(f(x) = 2x - 2\\).\n\n\n\n\n\n\n\n\n\n\n\n\nExercise 3\n\n\n\nA scientist measures temperature \\(T\\) (°C) as a function of time \\(t\\) (minutes).\nThe temperature drops from 80 °C at \\(t=0\\) to 68 °C at \\(t=6\\).\nFind the linear function \\(T(t)\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\nSlope: \\(m = (68 - 80)/(6 - 0) = -12/6 = -2\\).\n\nGeneral form: \\(T(t) = -2t + b\\).\n\nUse \\((0,80)\\): \\(80 = -2(0) + b \\;\\Rightarrow\\; b = 80\\).\n\nEquation: \\(T(t) = -2t + 80\\).\n\n\n\n\n\n\n\n\n\n\n\n\nExercise 4\n\n\n\nThe cost \\(C\\) (dollars) of sending text messages is modeled by a linear function with slope \\(0.05\\) and intercept \\(5\\).\n- Find the cost of 100 messages.\n- Explain the meaning of the slope and intercept.\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\n\\(C(100) = 0.05(100) + 5 = 10\\).\n\nSlope \\(0.05\\): each extra message adds 5 cents.\n\nIntercept \\(5\\): the base charge is $5 regardless of messages sent.\n\n\n\n\n\n\n\n\n\n\n\n\nExercise 5\n\n\n\nA line passes through the point \\((3,7)\\) with slope \\(-\\tfrac{1}{2}\\). Find the linear function with this graph and compute its value at \\(x=5\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\nGeneral form: \\(f(x) = -\\tfrac{1}{2}x + b\\).\n\nUse \\((3,7)\\): \\(7 = -\\tfrac{1}{2}(3) + b \\;\\Rightarrow\\; b = \\tfrac{17}{2}\\).\n\nFunction: \\(f(x) = -\\tfrac{1}{2}x + \\tfrac{17}{2}\\).\n\nAt \\(x=5\\): \\(f(5) = -\\tfrac{1}{2}(5) + \\tfrac{17}{2} = 6\\).",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Linear Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/quadratic_functions.html",
+    "href": "functions/quadratic_functions.html",
+    "title": "Quadratic Functions",
+    "section": "",
+    "text": "Overview\nA quadratic function has the form \\[\nf(x) = ax^2 + bx + c, \\quad a \\neq 0.\n\\]\nIts graph is a parabola. Quadratic functions are important in data science because minimizing squared error naturally produces expressions of this type.",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Quadratic Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/quadratic_functions.html#key-definitions-and-results",
+    "href": "functions/quadratic_functions.html#key-definitions-and-results",
+    "title": "Quadratic Functions",
+    "section": "Key Definitions and Results",
+    "text": "Key Definitions and Results\n\nVertex form:\nEvery quadratic can be written in the form \\[\nf(x) = a(x-h)^2 + k,\n\\] where \\((h,k)\\) is the vertex of the parabola.\nOptimization insight:\n\nIf \\(a&gt;0\\), the parabola opens upward. The minimum value of \\(f\\) is \\(k\\), achieved at \\(x=h\\).\n\nIf \\(a&lt;0\\), the parabola opens downward. The maximum value of \\(f\\) is \\(k\\), achieved at \\(x=h\\).",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Quadratic Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/quadratic_functions.html#completing-the-square-trick",
+    "href": "functions/quadratic_functions.html#completing-the-square-trick",
+    "title": "Quadratic Functions",
+    "section": "Completing the Square Trick",
+    "text": "Completing the Square Trick\nTo make a perfect square:\n\nStart with \\(x^2 + ax\\).\n\nAdd \\(\\big(\\tfrac{a}{2}\\big)^2\\) to complete the square: \\[\nx^2 + ax + \\Big(\\tfrac{a}{2}\\Big)^2 = \\left(x + \\tfrac{a}{2}\\right)^2.\n\\]\n\nThat’s why the method is: take half the coefficient of \\(x\\) and square it.",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Quadratic Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/quadratic_functions.html#examples",
+    "href": "functions/quadratic_functions.html#examples",
+    "title": "Quadratic Functions",
+    "section": "Examples",
+    "text": "Examples\n\n1) Simple case\n\\(f(x) = x^2 - 6x + 5\\)\n\nHalf of \\(-6\\) is \\(-3\\); square is \\(9\\).\n\nAdd and subtract \\(9\\):\n\\(f(x) = (x^2 - 6x + 9) - 9 + 5 = (x-3)^2 - 4\\).\n\nResult: Vertex form \\((x-3)^2 - 4\\).\nVertex \\((3,-4)\\), minimum \\(-4\\).\n\n\n\n2) Leading coefficient not \\(1\\)\n\\(f(x) = 2x^2 + 8x + 6\\)\n\nFactor \\(2\\): \\(f(x) = 2(x^2 + 4x) + 6\\).\n\nHalf of \\(4\\) is \\(2\\); square is \\(4\\).\n\nAdd and subtract \\(4\\) inside:\n\\(f(x) = 2((x+2)^2 - 4) + 6\\).\n\nSimplify: \\(f(x) = 2(x+2)^2 - 2\\).\n\nResult: Vertex form \\(2(x+2)^2 - 2\\).\nVertex \\((-2,-2)\\), minimum \\(-2\\).\n\n\n\n3) Maximization\n\\(f(x) = -x^2 + 6x + 7\\)\n\nFactor \\(-1\\): \\(f(x) = -(x^2 - 6x) + 7\\).\n\nHalf of \\(-6\\) is \\(-3\\); square is \\(9\\).\n\nAdd and subtract \\(9\\):\n\\(f(x) = -((x-3)^2 - 9) + 7 = -(x-3)^2 + 16\\).\n\nResult: Vertex form \\(-(x-3)^2 + 16\\).\nVertex \\((3,16)\\), maximum \\(16\\).",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Quadratic Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/quadratic_functions.html#exercises",
+    "href": "functions/quadratic_functions.html#exercises",
+    "title": "Quadratic Functions",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nExercise 1\n\n\n\nRewrite \\(f(x) = x^2 + 4x + 3\\) in vertex form. Identify the vertex and minimum.\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\nHalf of \\(4\\) is \\(2\\), square is \\(4\\).\n\n\\(f(x) = (x^2 + 4x + 4) - 4 + 3 = (x+2)^2 - 1\\).\n\nVertex \\((-2,-1)\\), minimum \\(-1\\).\n\n\n\n\n\n\n\n\n\n\n\n\nExercise 2\n\n\n\nRewrite \\(f(x) = 2x^2 - 8x + 1\\) in vertex form. Identify the vertex and minimum.\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\nFactor \\(2\\): \\(f(x) = 2(x^2 - 4x) + 1\\).\n\nHalf of \\(-4\\) is \\(-2\\), square is \\(4\\).\n\n\\(f(x) = 2((x-2)^2 - 4) + 1 = 2(x-2)^2 - 7\\).\n\nVertex \\((2,-7)\\), minimum \\(-7\\).\n\n\n\n\n\n\n\n\n\n\n\n\nExercise 3\n\n\n\nRewrite \\(f(x) = -x^2 - 4x + 5\\) in vertex form. Identify the vertex and maximum.\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\nFactor \\(-1\\): \\(f(x) = -(x^2 + 4x) + 5\\).\n\nHalf of \\(4\\) is \\(2\\), square is \\(4\\).\n\n\\(f(x) = -((x+2)^2 - 4) + 5 = -(x+2)^2 + 9\\).\n\nVertex \\((-2,9)\\), maximum \\(9\\).\n\n\n\n\n\n\n\n\n\n\n\n\nExercise 4\n\n\n\nMinimize \\(f(x) = 3x^2 + 12x + 9\\) by completing the square.\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\nFactor \\(3\\): \\(f(x) = 3(x^2 + 4x) + 9\\).\n\nHalf of \\(4\\) is \\(2\\), square is \\(4\\).\n\n\\(f(x) = 3((x+2)^2 - 4) + 9 = 3(x+2)^2 - 3\\).\n\nVertex \\((-2,-3)\\), minimum \\(-3\\).",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Quadratic Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/exp_log.html",
+    "href": "functions/exp_log.html",
+    "title": "Exponential and Logarithmic Functions",
+    "section": "",
+    "text": "Overview\nThe exponential function \\(e^x\\) and its inverse, the natural logarithm \\(\\ln(x)\\), appear all over mathematics and data science. Here we review the algebraic rules that let us simplify and solve problems involving exponentials and logs.",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Exponential and Logarithmic Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/exp_log.html#key-definitions-and-results",
+    "href": "functions/exp_log.html#key-definitions-and-results",
+    "title": "Exponential and Logarithmic Functions",
+    "section": "Key Definitions and Results",
+    "text": "Key Definitions and Results\n\nExponential function: \\(e^x\\), where \\(e \\approx 2.71828\\).\nNatural logarithm (inverse of \\(e^x\\)): \\[\ny = e^x \\quad \\Longleftrightarrow \\quad x = \\ln(y), \\quad y &gt; 0.\n\\]\nLaws of exponents:\n\n\\(e^{x+y} = e^x e^y\\)\n\\((e^x)^k = e^{kx}\\)\n\\(e^0 = 1\\), \\(e^{-x} = 1/e^x\\)\n\nLaws of logarithms:\n\n\\(\\ln(ab) = \\ln a + \\ln b\\)\n\\(\\ln\\!\\left(\\tfrac{a}{b}\\right) = \\ln a - \\ln b\\)\n\\(\\ln(a^k) = k \\ln a\\)\n\\(\\ln(1) = 0\\), \\(\\ln(e) = 1\\)\n\nLogarithms with other bases:\nFor \\(a&gt;0\\), \\(a\\neq 1\\), define \\(\\log_a(x)\\) as the inverse of \\(a^x\\).\nChange-of-base rule: \\[\n\\log_a(x) = \\frac{\\ln(x)}{\\ln(a)}.\n\\]",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Exponential and Logarithmic Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/exp_log.html#examples",
+    "href": "functions/exp_log.html#examples",
+    "title": "Exponential and Logarithmic Functions",
+    "section": "Examples",
+    "text": "Examples\n\nSimplify \\(e^2 e^5\\).\n\n\\(e^{2+5} = e^7\\).\n\nSimplify \\(\\ln(50) - \\ln(2)\\).\n\n\\(\\ln(50/2) = \\ln(25)\\).\n\nSimplify \\(\\ln(10^6)\\).\n\n\\(6 \\ln(10)\\).\n\nSolve for \\(x\\): \\(e^x = 20\\).\n\n\\(x = \\ln(20)\\).\n\nSolve for \\(x\\): \\(3^x = 20\\).\n\n\\(x = \\log_3(20) = \\tfrac{\\ln(20)}{\\ln(3)}\\).",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Exponential and Logarithmic Functions</span>"
+    ]
+  },
+  {
+    "objectID": "functions/exp_log.html#exercises",
+    "href": "functions/exp_log.html#exercises",
+    "title": "Exponential and Logarithmic Functions",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nExercise 1\n\n\n\nSimplify \\(e^3 e^4\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(e^{3+4} = e^7\\).\n\n\n\n\n\n\n\n\n\n\n\nExercise 2\n\n\n\nSimplify \\(\\ln(81) - \\ln(9)\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(\\ln(81/9) = \\ln(9)\\).\n\n\n\n\n\n\n\n\n\n\n\nExercise 3\n\n\n\nSimplify \\(\\ln(2^5)\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(5 \\ln(2)\\).\n\n\n\n\n\n\n\n\n\n\n\nExercise 4\n\n\n\nSolve for \\(x\\): \\(e^{2x} = 5\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(2x = \\ln(5) \\;\\;\\Rightarrow\\;\\; x = \\tfrac{1}{2}\\ln(5)\\).\n\n\n\n\n\n\n\n\n\n\n\nExercise 5\n\n\n\nSolve for \\(x\\): \\(4^x = 30\\).\n\n\n\n\n\n\nShow Answer\n\n\n\n\n\n\\(x = \\log_4(30) = \\tfrac{\\ln(30)}{\\ln(4)}\\).",
+    "crumbs": [
+      "Part II — Functions",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Exponential and Logarithmic Functions</span>"
+    ]
+  }
+]

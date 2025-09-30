@@ -1,0 +1,95 @@
+.figure {
+  margin: auto;
+  text-align: center;
+}
+
+.cell-code {
+  background-color: #fdfdfd;
+  border: 1px solid #e0e0e0;
+  padding: 0.25em 0.5em;
+  margin: 0.25em 0;
+  font-size: 0.9em;
+}
+
+.cell-output pre {
+  background-color: #eef6ff;
+  border-left: 2px solid #6699cc;
+  padding: 0.4em 0.6em;
+  margin: 0.5em 0;
+  font-family: monospace;
+  font-size: 0.9em;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.example-note {
+  text-align: right;
+  font-size: 0.95em;
+  color: #666;
+  font-style: italic;
+  margin-top: 0.15rem;
+}
+
+/* ===== Callout: NOTE (Exercises) — muted maroon ===== */
+.callout.callout-note {
+  border-left: 0.35rem solid #861F41 !important;   /* maroon stripe */
+  background: #F8F5F6 !important;                  /* very light maroon tint */
+}
+.callout.callout-note > .callout-header {
+  background: #F1E9EC !important;                  /* header strip */
+  color: #000 !important;
+}
+.callout.callout-note .callout-icon {
+  color: #861F41 !important;                       /* icon matches maroon */
+}
+.callout.callout-note .callout-title {
+  color: #000 !important;
+}
+
+/* Ensure the collapsible body also uses our tint */
+.callout.callout-note .callout-body,
+.callout.callout-note .callout-collapse {
+  background: #F8F5F6 !important;
+}
+
+/* ===== Callout: TIP (Answers) — muted orange ===== */
+.callout.callout-tip {
+  border-left: 0.35rem solid #E87722 !important;   /* orange stripe */
+  background: #FFF7F0 !important;                  /* very light orange tint */
+}
+.callout.callout-tip > .callout-header {
+  background: #FDEFE5 !important;                  /* header strip */
+  color: #000 !important;
+}
+.callout.callout-tip .callout-icon {
+  color: #E87722 !important;                       /* icon matches orange */
+}
+.callout.callout-tip .callout-title {
+  color: #000 !important;
+}
+.callout.callout-tip .callout-body,
+.callout.callout-tip .callout-collapse {
+  background: #FFF7F0 !important;
+}
+
+/* ===== Optional: IMPORTANT — Hokie Stone (neutral) ===== */
+.callout.callout-important {
+  border-left: 0.35rem solid #75787B !important;   /* Hokie Stone */
+  background: #F5F5F5 !important;
+}
+.callout.callout-important > .callout-header {
+  background: #ECECEC !important;
+  color: #000 !important;
+}
+.callout.callout-important .callout-icon {
+  color: #75787B !important;
+}
+.callout.callout-important .callout-body,
+.callout.callout-important .callout-collapse {
+  background: #F5F5F5 !important;
+}
+
+/* Round the stripe edge a bit so it looks like your screenshot */
+.callout {
+  border-radius: 0.75rem;
+}
